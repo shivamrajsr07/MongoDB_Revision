@@ -1,0 +1,48 @@
+
+# ==========================================
+# MongoDB RBAC Project - Git Ignore
+# ==========================================
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# MongoDB local database files
+data/
+db/
+*.wt
+WiredTiger*
+mongod.lock
+collection-*.wt
+
+# MongoDB logs
+*.log
+logs/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code workspace settings
+.vscode/*
+!.vscode/extensions.json
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Node.js dependencies (if added later)
+node_modules/
+
+# Python cache (if added later)
+__pycache__/
+*.py[cod]
